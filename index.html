@@ -652,8 +652,8 @@
 
     <!-- ================= JAVASCRIPT APPLICATION LOGIC ================= -->
     <script>
-        const SUPABASE_URL = 'COLE_SUA_URL_DO_SUPABASE_AQUI';
-        const SUPABASE_ANON_KEY = 'COLE_SUA_CHAVE_ANON_AQUI';
+        const SUPABASE_URL = 'https://rzvetgnztiykugzbrkef.supabase.co/rest/v1/';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ6dmV0Z256dGl5a3VnemJya2VmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgyMzI0NDEsImV4cCI6MjExMzgwODQ0MX0.eYJ-xEErv9clxNLHxFWQspJ4dRAotGK25AjpNVXNJ-s';
 
         const supabaseClient = (SUPABASE_URL.startsWith('http'))
             ? window.supabase.createClient(SUPABASE_URL.trim(), SUPABASE_ANON_KEY.trim())
